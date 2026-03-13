@@ -1,0 +1,38 @@
+{
+  "name": "pi-kimi-coder",
+  "version": "0.1.0",
+  "description": "Local pi provider extension for the Kimi Coding Plan login flow",
+  "type": "module",
+  "private": false,
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "kimi",
+    "moonshot",
+    "oauth"
+  ],
+  "author": "Michael Weiner",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mkw2000/pi-kimi-coder.git"
+  },
+  "homepage": "https://github.com/mkw2000/pi-kimi-coder#readme",
+  "bugs": {
+    "url": "https://github.com/mkw2000/pi-kimi-coder/issues"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "files": [
+    "extensions/",
+    "README.md",
+    "LICENSE"
+  ]
+}
